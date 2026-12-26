@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "creado": "2026-11-25T01:31:44Z",
+ "creado": "2026-12-26T17:31:47Z",
  "mods": {
   "7_days_to_die": {
-   "modVersion": "2026.11.04.2308",
+   "modVersion": "2026.12.26.1145",
    "minKoru": 1,
    "zip": {
-    "url": "https://github.com/soykoru/koru-mods/releases/download/7_days_to_die-2026.11.04.2308/7_days_to_die-2026.11.04.2308.zip",
-    "sha256": "e9d08c2fddbb9cd477d9efa216fbe85cccf0153d6a0db23778ff3b54f0f148fb",
-    "size": 40286
+    "url": "https://github.com/soykoru/koru-mods/releases/download/7_days_to_die-2026.12.26.1145/7_days_to_die-2026.12.26.1145.zip",
+    "sha256": "d51db24874704c99a62d8a4b23574c1f5e5782dd59783902d4974cd7c23e578f",
+    "size": 40929
    },
    "files": [
     {
      "dest": "KoruLink7DTD/KoruLink7DTD.dll",
-     "sha256": "fe9dc1c38ddb48aa24acbfd9e1e966c09d8810121f70ab6d3ab48e407af078b9"
+     "sha256": "868b190f6b555840d6cebc2d4488121f8d02813425458e8d787ab0ec5252e671"
     },
     {
      "dest": "KoruLink7DTD/ModInfo.xml",
@@ -22,17 +22,17 @@
    ]
   },
   "core_keeper": {
-   "modVersion": "2026.11.04.2308",
+   "modVersion": "2026.12.26.1145",
    "minKoru": 1,
    "zip": {
-    "url": "https://github.com/soykoru/koru-mods/releases/download/core_keeper-2026.11.04.2308/core_keeper-2026.11.04.2308.zip",
-    "sha256": "043181da9e3617e58c2a3d2f869ce3413688aab6ef502ed72f11a1fb237dde22",
-    "size": 44856
+    "url": "https://github.com/soykoru/koru-mods/releases/download/core_keeper-2026.12.26.1145/core_keeper-2026.12.26.1145.zip",
+    "sha256": "b2d723cc8c2ecb08ba78b8769912bf3fdb90234b52b44e364931a8bfd073d750",
+    "size": 46334
    },
    "files": [
     {
      "dest": "KoruLinkCoreKeeper/KoruLinkCoreKeeper.dll",
-     "sha256": "712fa5a82e3460c67d4a60a5d0379fe4b1813e47bcd1bfee4abaef4ef8a50ca7"
+     "sha256": "303d59752c2130526ebbacd6b1d9271557f668d6e0dc17d010b510a774f38d7c"
     },
     {
      "dest": "KoruLinkCoreKeeper/ModManifest.json",
@@ -195,77 +195,77 @@
    ]
   },
   "peak": {
-   "modVersion": "2026.11.04.2308",
+   "modVersion": "2026.12.26.1204",
    "minKoru": 1,
    "zip": {
-    "url": "https://github.com/soykoru/koru-mods/releases/download/peak-2026.11.04.2308/peak-2026.11.04.2308.zip",
-    "sha256": "9e79af5a2f676e0d4af998d4c6358dd9688da8fd3704bc731438b9b4e467d8e9",
-    "size": 58334
+    "url": "https://github.com/soykoru/koru-mods/releases/download/peak-2026.12.26.1204/peak-2026.12.26.1204.zip",
+    "sha256": "ecddafd7c1be4d613f550dd5b04618be26b4ff070aa3f161b14fa2f0404ebec1",
+    "size": 59141
    },
    "files": [
     {
      "dest": "KoruLink/KoruLinkPeak.dll",
-     "sha256": "a05f82fb523a92d2e8f5ea3e0fd1b2504da9e52d6cda467b1138c11ece21c7a3"
+     "sha256": "2159b159b792407db82efa131f00a50f42193211bae605d830c1d3f058832afd"
     }
    ]
   },
   "repo": {
-   "modVersion": "2026.11.04.2311",
+   "modVersion": "2026.12.26.1145",
    "minKoru": 1,
    "zip": {
-    "url": "https://github.com/soykoru/koru-mods/releases/download/repo-2026.11.04.2311/repo-2026.11.04.2311.zip",
-    "sha256": "86b3cc5db22bb3dd770b46dc8ad2b6f80150efe2caaede8e6ce698929a2a5332",
-    "size": 41886
+    "url": "https://github.com/soykoru/koru-mods/releases/download/repo-2026.12.26.1145/repo-2026.12.26.1145.zip",
+    "sha256": "78291f38119837fe3b650f9768a7e4a89cf00ed1166c056145e6f287d6fd241e",
+    "size": 43656
    },
    "files": [
     {
      "dest": "KoruLinkRepo.dll",
-     "sha256": "8c215b4e4ac42a7c9b44c3786d8e949cf3ba202e36ab21d2c5f6cd252f5ff3b2"
+     "sha256": "229d7b7784791f9ccfc3115c8315fa54de448554aa809206093f7408c230b908"
     }
    ]
   },
   "ror2": {
-   "modVersion": "2026.11.04.2308",
+   "modVersion": "2026.12.26.1145",
    "minKoru": 1,
    "zip": {
-    "url": "https://github.com/soykoru/koru-mods/releases/download/ror2-2026.11.04.2308/ror2-2026.11.04.2308.zip",
-    "sha256": "00f4fc6a9b2f3ad52aa962c0b3d20001206524ce8a73ba810fc25bf51622ba01",
-    "size": 38069
+    "url": "https://github.com/soykoru/koru-mods/releases/download/ror2-2026.12.26.1145/ror2-2026.12.26.1145.zip",
+    "sha256": "525f30764bb4a2d3c75d0b9da751dbedc44a95878d1eb60b6228b232c74f4cdf",
+    "size": 38617
    },
    "files": [
     {
      "dest": "KoruLinkRoR2.dll",
-     "sha256": "35f315d07666f6b29361afb07053c7016858911a26d7420caa6467a90c8d6d9c"
+     "sha256": "0e72c8f872e1994ae49d19ee33088fbe10c89b4b426816bc157886ad59b903e5"
     }
    ]
   },
   "silksong": {
-   "modVersion": "2026.11.24.1948",
+   "modVersion": "2026.12.26.1204",
    "minKoru": 1,
    "zip": {
-    "url": "https://github.com/soykoru/koru-mods/releases/download/silksong-2026.11.24.1948/silksong-2026.11.24.1948.zip",
-    "sha256": "5f338bf92ea9f053725676003522c7b434f6a3eae3ddbe04feae69660bee8c26",
-    "size": 75515
+    "url": "https://github.com/soykoru/koru-mods/releases/download/silksong-2026.12.26.1204/silksong-2026.12.26.1204.zip",
+    "sha256": "02547a59b40f4989d874dc05ecbfc597488afc59bbb7c9ac67a1c449936fa2da",
+    "size": 77330
    },
    "files": [
     {
      "dest": "KoruLink/KoruLinkSilksong.dll",
-     "sha256": "22b67fc25b30abcd188fd70e5807d7138c06e05dba24e08427ce10002737cca0"
+     "sha256": "598b68292ffb7c0fb1868b09571b746b0e96130e4df17e73e9efc9a58df5eb1b"
     }
    ]
   },
   "stardew_valley": {
-   "modVersion": "2026.11.04.2341",
+   "modVersion": "2026.12.26.1145",
    "minKoru": 1,
    "zip": {
-    "url": "https://github.com/soykoru/koru-mods/releases/download/stardew_valley-2026.11.04.2341/stardew_valley-2026.11.04.2341.zip",
-    "sha256": "f06795b91b8a799b32e97391d3628faa8700008a534db5a77e2871e8dcb138f5",
-    "size": 78840
+    "url": "https://github.com/soykoru/koru-mods/releases/download/stardew_valley-2026.12.26.1145/stardew_valley-2026.12.26.1145.zip",
+    "sha256": "93fee85a47d0dbfcfda2081d1f2cb5236030c33be232861438d0df2b29bfc5c0",
+    "size": 79570
    },
    "files": [
     {
      "dest": "KoruLinkStardew/KoruLinkStardew.dll",
-     "sha256": "b7340d06b239895854e4cfde35c408397bf3ad21b2e8dadfc901dc5040a0d178"
+     "sha256": "3dc117b65b65801a3ef6cd15443751fb76c0d620896d51dab474189c2c60ddda"
     },
     {
      "dest": "KoruLinkStardew/manifest.json",
@@ -274,62 +274,62 @@
    ]
   },
   "tcg_card_shop": {
-   "modVersion": "2026.11.04.2334",
+   "modVersion": "2026.12.26.1145",
    "minKoru": 1,
    "zip": {
-    "url": "https://github.com/soykoru/koru-mods/releases/download/tcg_card_shop-2026.11.04.2334/tcg_card_shop-2026.11.04.2334.zip",
-    "sha256": "fd3e31861d8412830b3e2d3a0004381c9f0ad0b72472b3c83875fe3b0a229352",
-    "size": 35475
+    "url": "https://github.com/soykoru/koru-mods/releases/download/tcg_card_shop-2026.12.26.1145/tcg_card_shop-2026.12.26.1145.zip",
+    "sha256": "d7d0ddda13bd8fec37c10afb2e72ba28d2a0561da6c5b82cd5c9825e787e7038",
+    "size": 35999
    },
    "files": [
     {
      "dest": "KoruLinkTCG/KoruLinkTCG.dll",
-     "sha256": "ae3398dcbfce1efde4a9e8f56abadf122da0eb74ef2f5f8421bbbac8336d9a98"
+     "sha256": "185878b33732f0a896b3e94372144ad93e1c954eb06c85dbce0688df3f7c01b6"
     }
    ]
   },
   "terraria": {
-   "modVersion": "2026.11.04.2308",
+   "modVersion": "2026.12.26.1145",
    "minKoru": 1,
    "zip": {
-    "url": "https://github.com/soykoru/koru-mods/releases/download/terraria-2026.11.04.2308/terraria-2026.11.04.2308.zip",
-    "sha256": "b90a6ec7059f33b974cde668400e92a35e567a001a5285bc3eb2108be531f286",
-    "size": 97678
+    "url": "https://github.com/soykoru/koru-mods/releases/download/terraria-2026.12.26.1145/terraria-2026.12.26.1145.zip",
+    "sha256": "5c82d31921e2c33bcd43b04d2b8fc704c6c6b04ca1b72d2a2dc2ab05765d7630",
+    "size": 98437
    },
    "files": [
     {
      "dest": "KoruLinkTerraria.tmod",
-     "sha256": "25c7f3f7543f1e517f2f9bf2b248c9526b90c10a164135635f8a2f7f353c44c1"
+     "sha256": "07200608e5d76bfd9710f684b937e5527ff5ce591242859dabf975b7374941c8"
     }
    ]
   },
   "valheim": {
-   "modVersion": "2026.11.04.2308",
+   "modVersion": "2026.12.26.1145",
    "minKoru": 1,
    "zip": {
-    "url": "https://github.com/soykoru/koru-mods/releases/download/valheim-2026.11.04.2308/valheim-2026.11.04.2308.zip",
-    "sha256": "dfdd68bbb7e6fd74842f7060fe3b6a2a287119fd1704d3dd360150f1b60a90bd",
-    "size": 47902
+    "url": "https://github.com/soykoru/koru-mods/releases/download/valheim-2026.12.26.1145/valheim-2026.12.26.1145.zip",
+    "sha256": "9b52b0c1a49bde447d5a149df297e81264f856b558e413bc99f05a0f678d4226",
+    "size": 48489
    },
    "files": [
     {
      "dest": "KoruLinkValheim.dll",
-     "sha256": "6553758765e2f83ffff7b936498adff32cb588050887e2775016441bf5f86335"
+     "sha256": "1cec4eb8682e65b713da94184280358eece88ca71ada64def2ac79c7584f1a0c"
     }
    ]
   },
   "worldbox": {
-   "modVersion": "2026.10.06.0545",
+   "modVersion": "2026.12.26.1145",
    "minKoru": 1,
    "zip": {
-    "url": "https://github.com/soykoru/koru-mods/releases/download/worldbox-2026.10.06.0545/worldbox-2026.10.06.0545.zip",
-    "sha256": "f36191738f4bac891d25c25d39f587362fb50b36c765c02e7ce57391315ae3cf",
-    "size": 24612
+    "url": "https://github.com/soykoru/koru-mods/releases/download/worldbox-2026.12.26.1145/worldbox-2026.12.26.1145.zip",
+    "sha256": "93e01b0712bb85325c0af63306731b49f59d0ac585160cbd0f6fbd412cb9ea59",
+    "size": 25287
    },
    "files": [
     {
      "dest": "KoruLinkWorldBox.dll",
-     "sha256": "564e1f18c2f75d7837897a1964e9e06251271d4b1d93e359ebfc396058c6ff34"
+     "sha256": "c0d61cec9f22cfc6c55809eb90c8699616bde7e993cb04550c184d70af9b2d53"
     }
    ]
   }
@@ -520,8 +520,8 @@
    "perfil": {
     "id": "fabric-loader-0.19.5-26.3",
     "inheritsFrom": "26.3",
-    "releaseTime": "2026-11-24T15:08:36+0000",
-    "time": "2026-11-24T15:08:36+0000",
+    "releaseTime": "2026-12-26T15:13:45+0000",
+    "time": "2026-12-26T15:13:45+0000",
     "type": "release",
     "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
     "arguments": {
